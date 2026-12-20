@@ -1,0 +1,16 @@
+bin/
+obj/
+dist/
+*.zip
+*.7z
+*.rar
+*.tmp
+*.corrupt
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+TestResults/
